@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Asisten - Chatbot Pintar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+    <header class="header">
+      <div class="logo">🤖</div>
+      <div>
+        <h1>AI Asisten</h1>
+        <p>Asisten Virtual Berbasis Generative AI</p>
+      </div>
+    </header>
+
+    <main class="chat-container">
+      <div class="welcome" id="welcome">
+        <div class="welcome-icon">✨</div>
+        <h2>Halo! Selamat Datang</h2>
+        <p>Saya AI Asisten. Silakan tanyakan apa saja kepada saya.</p>
+      </div>
+
+      <div id="chatMessages" class="messages"></div>
+
+      <div id="loading" class="loading" hidden>
+        AI sedang berpikir...
+      </div>
+    </main>
+
+    <div class="input-area">
+      <form id="chatForm">
+        <textarea
+          id="userInput"
+          placeholder="Ketik pertanyaan Anda di sini..."
+          rows="1"
+          required
+        ></textarea>
+        <button type="submit" id="sendButton">Kirim ➤</button>
+      </form>
+      <p class="note">AI Asisten dapat membuat kesalahan. Periksa kembali informasi penting.</p>
+    </div>
+
+    <footer>
+      <p>© 2026 AI Asisten | Proyek WEB - AI Generatif</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
